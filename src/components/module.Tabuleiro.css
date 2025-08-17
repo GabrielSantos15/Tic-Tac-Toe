@@ -1,0 +1,50 @@
+.tabu {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: #fff;
+  border-radius: 15px;
+  outline: 2px solid #000;
+  overflow: hidden;
+  width: 100%;
+}
+
+.casa {
+  display: grid;
+  place-content: center;
+  font-size: clamp(30px, 5vw, 50px);
+  font-weight: bold;
+
+  aspect-ratio: 1/1;
+  border: 1px solid #000000;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+
+    -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10+ */
+  user-select: none; /* Standard */
+
+
+}
+
+.casa:hover {
+  background-color: #eee;
+}
+
+.casa:not([data-simb=""]) {
+  cursor: auto;
+}
+
+.casa[data-simb="X"] {
+  background-color: #d877ff;
+  color: #fff;
+}
+
+.casa[data-simb="O"] {
+  background-color: #17f5ea;
+  color: #fff;
+}
+
+.casa.vencedora {
+  background-color: #ffd700;
+  color: #000;
+}
