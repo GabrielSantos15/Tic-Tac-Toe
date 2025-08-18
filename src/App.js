@@ -153,6 +153,7 @@ function App() {
     setJogo(jogoInicial);
     setVencedorLinha([]);
     setSimboloAtual("X");
+    setTextStatus("Vez do jogador X");
   };
 
   return (
